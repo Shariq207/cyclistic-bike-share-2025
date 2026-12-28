@@ -37,6 +37,7 @@ RStudio (tidyverse, lubridate, ggplot2), Power BI, Excel summary tables
 \- `Scripts/02\_analysis.R` - member vs casual summaries by day, hour, month, bike type, top stations
 
 \- `Scripts/03\_plots.R` - 6 publication-ready ggplot visualizations
+- `Scripts/04_statistical_analysis.R` - t-test, chi-square, ANOVA, correlation, linear and logistic regression with effect sizes
 
 \- `Data/Processed/` - summary CSV tables used for Power BI dashboard
 
@@ -44,7 +45,15 @@ RStudio (tidyverse, lubridate, ggplot2), Power BI, Excel summary tables
 
 \- `Outputs/Reports/` - full report
 
+## Statistical Analysis
+- Welch t-test: casual rides longer by 7.73 min, t = 252.23, p < .001, Cohen's d = 0.27
+- Chi-square: casual weekend 37.2% vs member 23.4%, X2 = 116,386, p < .001, Cramer's V = 0.147
+- Two-way ANOVA: user type, day, and interaction all p < .001, eta-squared user = 0.016
+- Correlation: daily rides vs casual share r = 0.758, daily rides vs mean ride length r = 0.730, both p < .001
+- Linear regression: member -7.42 min, weekend +2.63 min, electric -6.46 min, R2 = 0.030
+- Logistic regression: weekend ride OR = 0.54 for being member, 46% lower odds
 
+Effect sizes are reported with p-values because with 5.4M rides significance alone does not show practical importance. Full table: `Outputs/Reports/statistical_analysis_summary.md`
 
 \## Data Note
 
